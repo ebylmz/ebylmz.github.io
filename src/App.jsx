@@ -15,8 +15,8 @@ export default function App() {
         <Intro />
         <About />
         <Education />
-        <Publications />
         <Experience />
+        <Publications />
         <Projects />
         <Footer />
       </main>

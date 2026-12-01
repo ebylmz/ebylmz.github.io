@@ -25,11 +25,12 @@ export default function Publications() {
       <ul className="publication-list">
         {publications.map((pub, i) => (
           <FadeInSection key={i} delay={`${i * 100}ms`}>
-            <li>
-              <a href={pub.link} target="_blank" rel="noopener noreferrer">
+            <li className="publication-card">
+              <a className="publication-title" href={pub.link} target="_blank" rel="noopener noreferrer">
                 {pub.title}
-              </a>{' '}
-              — <span className="venue">{pub.venue}</span>
+              </a>
+              <p className="authors">{pub.authors}</p>
+              <span className="venue">{pub.venue}</span>
             </li>
           </FadeInSection>
         ))}

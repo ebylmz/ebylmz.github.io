@@ -13,7 +13,7 @@ const experienceData = {
     roles: [
       {
         jobTitle: 'Research Assistant',
-        duration: 'Dec 2025 – Present',
+        duration: 'Apr 2025 – Present',
         location: 'Kocaeli, Turkey',
         desc: [
           'Developed a zero-shot 6D object pose estimation pipeline integrating vision transformer-based correspondence matching with neural pose recovery.',
