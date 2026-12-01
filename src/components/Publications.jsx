@@ -6,14 +6,14 @@ export default function Publications() {
     {
       title: 'PnP-Transformer: A Neural Pose Solver for Zero-Shot 6D Object Pose Estimation',
       authors: 'E. B. Yilmaz and Y. Genc',
-      venue: 'ECCV 2026 (R6D Workshop)',
-      link: 'https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESYgHrOzAV5uhLZsiWkhPJZFbH0eahwEr_5cUmIyp7wEilo28JmbOc6QElAWpDy6l3WEvJ7iiXYqZSFplM59JWFipFtEF0D1uAzoN1HYZhSgfitOSV1Kae6Ac0n_StLfxaE5ox&ved=2ahUKEwiA85L0jIqXAxVtR_EDHXu-IW8QFnoECB8QAQ&uoh=2&usg=AOvVaw3LqPC4fVbtkt7Hwjgqw9Tw'
+      venue: 'ECCV 2026 R6D Workshop',
+      link: 'https://arxiv.org/abs/2610.26096'
     },
     {
-      title: 'Architectural Works of the Early Republic Period from an Artificial Intelligence Perspective',
-      authors: 'E. B. Yilmaz, et al.',
-      venue: 'IEEE SIU 2024',
-      link: 'https://ieeexplore.ieee.org/abstract/document/10600693/'
+      title: 'Viewing History through the Lens of Artificial Intelligence Classification of late Ottoman and early Republican period buildings in Türkiye with Convolutional Neural Network (CNN)',
+      authors: 'E. B. Yilmaz, F. Tan, C. Balcan, E. Arslanturk, S. E. Ercan, Y. S. Akgul',
+      venue: 'eCAADe 2024',
+      link: 'https://www.researchgate.net/publication/384724888_Viewing_History_through_the_Lens_of_Artificial_Intelligence_Classification_of_late_Ottoman_and_early_Republican_period_buildings_in_Turkiye_with_Convolutional_Neural_Network_CNN'
     }
   ]
 
